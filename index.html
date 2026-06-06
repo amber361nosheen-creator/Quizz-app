@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+body{
+
+
+    background: linear-gradient(to right, #36d1dc, #5b86e5);
+}
+.main{
+background: linear-gradient(135deg, #01d6f2, #fe8c00);
+    padding: 10px;
+    border: 7px groove black;
+    border-radius: 15px;
+}
+#btn:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+    #btn{
+border-color: brown;
+border: 2px solid rgb(0, 255, 26) ;
+background-color: chartreuse;
+color: black;
+height: 40px;
+width: 80px;
+border-radius: 10px;
+    }
+</style>
+<body>
+    <div class="main">
+        <p id="timer"></p>
+<p id="ques"></p>
+<input onclick="clicked()"  value="1" type="radio" name="options" id="">
+<label id="opt1"></label><br><br> 
+
+<input onclick="clicked()" value="2" type="radio" name="options" id="">
+<label id="opt2"></label><br><br>
+
+<input onclick="clicked()" value="3" type="radio" name="options" id="">
+<label id="opt3"></label><br><br>
+
+<button disabled onclick="nextQuestion()" id="btn" type="button">NEXT</button>
+
+
+
+
+
+
+
+
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
